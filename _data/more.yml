@@ -1,0 +1,10 @@
+# Add "link:" to an item to make its title clickable.
+- name: Awards
+  items:
+    - {title: Government Scholarship, detail: Higher Secondary Certificate Examination, date: "2019"}
+- name: Certifications
+  items:
+    - {title: IELTS Academic, detail: Band 8.0, date: "2026"}
+    - {title: AWS Academy Cloud Foundations, detail: Amazon Web Services, date: "2024", link: "https://www.credly.com/badges/eb004b6e-85fb-44ab-886a-4030e8a5df14"}
+    - {title: Docker for Absolute Beginners, detail: KodeKloud, date: "2024", link: "https://learn.kodekloud.com/certificate/2DECCBF81770-2DECC6014C14-2DECC5C506C8"}
+    - {title: Intro to Machine Learning, detail: Kaggle, date: "2023", link: "https://www.kaggle.com/learn/certification/ishrarnazahchowdhury/intro-to-machine-learning"}

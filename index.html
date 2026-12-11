@@ -1,0 +1,93 @@
+---
+layout: default
+---
+<section id="about" class="intro">
+  <div>
+    <h1>{{ site.author }}</h1>
+    <p class="role">{{ site.role }}</p>
+    <p>I am a Lecturer in the Department of Computer Science and Engineering at <strong>Metropolitan University</strong>. I earned my B.Sc. (Engg.) degree in Computer Science and Engineering from <strong>Shahjalal University of Science and Technology (SUST)</strong>. My research interests are <strong>human-computer interaction, child-computer interaction, conversational agents and learning technologies</strong>.</p>
+    <p>For my undergraduate thesis, I explored how interactive technologies can support young children's learning.</p>
+    <p>When I am not on my computer, I am either reading a book or painting.</p>
+    <p class="links">
+      <a href="mailto:{{ site.email }}">Email</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+      <a href="https://github.com/{{ site.github }}">GitHub</a>
+      {% if site.google_scholar != "" %}<a href="{{ site.google_scholar }}">Google Scholar</a>{% endif %}
+    </p>
+  </div>
+  {% if site.photo != "" %}<img class="photo" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.author }}" width="230" height="230">{% endif %}
+</section>
+
+<section id="interests">
+  <h2>Research interests</h2>
+  <p>{{ site.interests | join: ", " }}</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="row">
+    <p class="when">Feb 2020 – Jul 2025</p>
+    <div>
+      <h3>B.Sc. (Engg.) in Computer Science and Engineering</h3>
+      <p class="muted">Shahjalal University of Science and Technology (SUST)</p>
+      <p><em>Graduated with distinction</em></p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Teaching experience</h2>
+  {% for job in site.data.experience %}
+  <div class="row">
+    <p class="when">{{ job.date }}</p>
+    <div>
+      <h3>{{ job.title }}</h3>
+      <p class="muted">{{ job.place }}</p>
+      {% for point in job.points %}<p>{{ point }}</p>{% endfor %}
+      {% if job.tags %}<p>Courses: {{ job.tags | join: ", " }}</p>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<section id="projects">
+  <h2>Academic projects</h2>
+  {% for p in site.data.projects %}
+  <div class="row">
+    <p class="when">{{ p.date }}</p>
+    <div>
+      <h3>{{ p.title }}</h3>
+      <p class="muted">{{ p.course }}</p>
+      <p>{{ p.text }}</p>
+      <div class="tools">
+        {% for tag in p.tags %}{% assign logo = site.data.logos[tag] %}{% if logo %}<span class="tip" data-name="{{ tag }}"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/{{ logo }}.svg" alt="{{ tag }}" width="30" height="30" loading="lazy"></span>{% endif %}{% endfor %}
+        {% for tag in p.tags %}{% unless site.data.logos[tag] %}<span class="muted">{{ tag }}</span>{% endunless %}{% endfor %}
+        {% if p.code %}<a href="{{ p.code }}" aria-label="{{ p.title }} on GitHub">GitHub</a>{% endif %}
+        {% if p.demo %}<a href="{{ p.demo }}" aria-label="{{ p.title }} demo">Demo</a>{% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  {% for group in site.data.skills %}
+  <div class="row">
+    <h3 class="when">{{ group.name }}</h3>
+    <p>{{ group.items | join: ", " }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section id="more">
+  {% for group in site.data.more %}
+  <h2>{{ group.name }}</h2>
+  {% for item in group.items %}
+  <div class="row">
+    <p class="when">{{ item.date }}</p>
+    <p>{% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}<strong>{{ item.title }}</strong>{% endif %}<span class="muted">, {{ item.detail }}</span></p>
+  </div>
+  {% endfor %}
+  {% endfor %}
+</section>

@@ -1,0 +1,30 @@
+# Newest first. Add "code:" or "demo:" with a URL to show a button.
+- title: Discovering Themes in Bangla Reviews
+  course: Machine Learning Lab
+  date: Jun 2024 – Dec 2024
+  text: Built a Bangla review dataset to apply topic modeling to uncover common themes, and evaluate the coherence among resulting topics.
+  tags: [Python, Gensim, NLP]
+- title: HealthHive
+  code: https://github.com/ishrar-chowdhury/HealthHive
+  course: Database System Lab
+  date: Mar 2023 – Aug 2023
+  text: A personal health record system featuring medication trackers, digitalised prescriptions and reports.
+  tags: [Flutter, Figma, MySQL]
+- title: eCourseManagement
+  code: https://github.com/ishrar-chowdhury/eCourseManagement
+  course: Web Technologies
+  date: Mar 2023 – Aug 2023
+  text: An online course management system that handles course registration and user authentication.
+  tags: [Java, JSP, Servlet, Apache Tomcat, HTML, CSS, MySQL]
+- title: SmartFarm
+  code: https://github.com/ishrar-chowdhury/SmartFarm
+  course: Project Work II
+  date: Aug 2022 – Feb 2023
+  text: An IoT-based smart agriculture system that monitors soil moisture, air temperature and relative humidity, with automatic irrigation and remote control of water pump motors.
+  tags: [Flutter, Firebase]
+- title: Sneaky
+  code: https://github.com/ishrar-chowdhury/Sneaky
+  course: Object Oriented Programming Language Lab
+  date: Feb 2022 – Aug 2022
+  text: A 2D word hunting game where players explore a map to collect the letters of a target word, with animated sprites, obstacles, a life system and sound.
+  tags: [Java, Java Swing]

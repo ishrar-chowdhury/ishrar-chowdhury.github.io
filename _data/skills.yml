@@ -1,0 +1,8 @@
+- name: Research methods
+  items: [User studies, Experimental design, Qualitative interviews, Statistical analysis]
+- name: Languages
+  items: [Python, C, C++, Java, SQL, Dart, HTML, CSS]
+- name: Libraries and frameworks
+  items: [NumPy, pandas, Scikit-learn, Gensim, Matplotlib, Flutter, Java Swing]
+- name: Tools
+  items: [IBM SPSS Statistics, Figma, Git, Docker, LaTeX, Visual Studio Code, Android Studio, Google Colaboratory]

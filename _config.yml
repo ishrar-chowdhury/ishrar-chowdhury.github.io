@@ -1,0 +1,29 @@
+# ---------------- Edit these ----------------
+title: Ishrar Nazah Chowdhury
+description: Lecturer in Computer Science and Engineering at Metropolitan University, researching human-computer interaction, child-computer interaction and conversational agents.
+author: Ishrar Nazah Chowdhury
+short_name: Ishrar Chowdhury
+role: Lecturer in Computer Science and Engineering
+
+# Shown under Research interests
+interests:
+  - Human-Computer Interaction
+  - Child-Computer Interaction
+  - Conversational Agents
+  - Learning Technologies
+
+email: ishrar.chowdhury19@gmail.com
+github: ishrar-chowdhury
+linkedin: ishrar-nazah-chowdhury
+photo: /assets/img/profile.jpg
+google_scholar: ""     # full URL
+
+# ---------------- Site settings ----------------
+url: "https://ishrar-chowdhury.github.io"
+baseurl: ""
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
